@@ -64,4 +64,4 @@ source install/setup.bash
 ros2 launch autopatrol_robot autopatrol.launch.py
 ```
 ## 3 作者
-- [xpg271](https://github.com/xpg271)
+- [xpg-666](https://github.com/xpg-666)
